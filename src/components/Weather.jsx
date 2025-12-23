@@ -1,7 +1,7 @@
 import {useSelector} from "react-redux";
 
 const Weather = () => {
-    const weather = useSelector(state => state.weatherInfo);
+    const weather = useSelector(state => state.weather);
     const message = useSelector(state => state.message);
 
     if (message) {
@@ -10,7 +10,7 @@ const Weather = () => {
         )
     }
     return (
-        <div className={'infoWeath'}>
+        <div className={'infoWeather'}>
             <p>Location: {weather.country}, {weather.city}</p>
             <p>Temp: {weather.temp}</p>
             <p>Pressure: {weather.pressure}</p>

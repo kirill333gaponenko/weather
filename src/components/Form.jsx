@@ -1,5 +1,5 @@
 import {useState} from "react";
-import {fetchWeather} from "../actions/weatherActions.js";
+import {fetchWeather} from "../features/api/weatherAction.js";
 import {useDispatch} from "react-redux";
 
 const Form = () => {
